@@ -1,0 +1,10 @@
+/target
+/.lein-*
+/.nrepl-port
+/.cpcache
+/.clj-kondo
+/.lsp
+/.idea
+*.iml
+*.class
+*.log
